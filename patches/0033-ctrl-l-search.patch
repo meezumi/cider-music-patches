@@ -1,0 +1,25 @@
+--- a/src/renderer/main/events.js
++++ b/src/renderer/main/events.js
+@@ -50,6 +50,22 @@
+         });
+         app.showCollection(hist.data, app.getLz("term.history"));
+       }
++      // CTRL+L: straight to the search box, as in a browser's address bar.
++      // What is already there is selected, so typing replaces it. Only in
++      // the main window, not the mini player or fullscreen; a collapsed
++      // library is opened first, since the sidebar's box goes with it.
++      if (event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey && event.code === "KeyL" && app.appMode === "player") {
++        event.preventDefault();
++        if (app.chrome.sidebarCollapsed && app.getThemeDirective("windowLayout") != "twopanel") {
++          app.chrome.sidebarCollapsed = false;
++          await app.$nextTick();
++        }
++        const box = document.querySelector("#app-sidebar .app-sidebar-header .search-input, .app-chrome .app-chrome-item.search .search-input");
++        if (box) {
++          box.focus();
++          box.select();
++        }
++      }
+       // CTRL+F10
+       if (event.ctrlKey && event.keyCode == 121) {
+         try {
