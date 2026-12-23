@@ -1,5 +1,5 @@
 {
-  "name": "cider-self-diy",
+  "name": "cider-music-patches",
   "version": "0.25.0",
   "private": true,
   "description": "Personal patches for Cider 1.6.3, applied to app.asar locally.",
