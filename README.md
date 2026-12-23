@@ -2,15 +2,15 @@
   <img src="assets/cider.png" alt="Cider" width="128" height="128">
 </p>
 
-<h1 align="center">cider-self-diy</h1>
+<h1 align="center">cider-music-patches</h1>
 
 <p align="center">
   <em>Personal patches for Cider 1.6.3, applied to <code>app.asar</code> locally.</em>
 </p>
 
 <p align="center">
-  <a href="https://github.com/meezumi/cider-self-diy/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/meezumi/cider-self-diy?style=flat-square&labelColor=1c1c1e&color=fa2d48"></a>
-  <a href="https://github.com/meezumi/cider-self-diy/tree/main/patches"><img alt="Patches" src="https://img.shields.io/github/directory-file-count/meezumi/cider-self-diy/patches?type=file&label=patches&style=flat-square&labelColor=1c1c1e&color=fa2d48"></a>
+  <a href="https://github.com/meezumi/cider-music-patches/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/meezumi/cider-music-patches?style=flat-square&labelColor=1c1c1e&color=fa2d48"></a>
+  <a href="https://github.com/meezumi/cider-music-patches/tree/main/patches"><img alt="Patches" src="https://img.shields.io/github/directory-file-count/meezumi/cider-music-patches/patches?type=file&label=patches&style=flat-square&labelColor=1c1c1e&color=fa2d48"></a>
   <img alt="Cider 1.6.3" src="https://img.shields.io/badge/Cider-1.6.3-fa2d48?style=flat-square&labelColor=1c1c1e">
   <a href="LICENSE"><img alt="AGPL-3.0-only" src="https://img.shields.io/badge/license-AGPL--3.0--only-fa2d48?style=flat-square&labelColor=1c1c1e"></a>
 </p>
@@ -32,7 +32,7 @@ Patches against Cider's `app.asar`, plus the scripts to apply them. Each patch
 is one fix, in its own commit, numbered in `patches/`.
 
 **Every patch is written up in full on the
-[releases page](https://github.com/meezumi/cider-self-diy/releases)** — what
+[releases page](https://github.com/meezumi/cider-music-patches/releases)** — what
 broke, why, and what the fix does. That's the documentation; this file is just
 how to build and install.
 
